@@ -1,0 +1,27 @@
+2026-01-16 15:28:14 | INFO     | app | 요청 시작 | GET /todos | Client: 127.0.0.1
+2026-01-16 15:28:14 | INFO     | app | 요청 완료 | GET /todos | Status: 404 | 처리 시간: 0.003s
+2026-01-16 15:32:23 | INFO     | app | 요청 시작 | GET /user/todos | Client: 127.0.0.1
+2026-01-16 15:32:23 | INFO     | app | 요청 완료 | GET /user/todos | Status: 404 | 처리 시간: 0.002s
+2026-01-16 15:33:51 | INFO     | app | 요청 시작 | GET /user/todos | Client: 127.0.0.1
+2026-01-16 15:33:51 | INFO     | app | 요청 완료 | GET /user/todos | Status: 404 | 처리 시간: 0.009s
+2026-01-16 15:33:56 | INFO     | app | 요청 시작 | POST /todos | Client: 127.0.0.1
+2026-01-16 15:33:56 | INFO     | app | 요청 완료 | POST /todos | Status: 404 | 처리 시간: 0.001s
+2026-01-16 15:34:11 | INFO     | app | 요청 시작 | GET / | Client: 127.0.0.1
+2026-01-16 15:34:11 | INFO     | app | 메인 엔드포인트 호출
+2026-01-16 15:34:11 | INFO     | app | 요청 완료 | GET / | Status: 200 | 처리 시간: 0.012s
+2026-01-16 15:34:11 | INFO     | app | 요청 시작 | GET /favicon.ico | Client: 127.0.0.1
+2026-01-16 15:34:11 | INFO     | app | 요청 완료 | GET /favicon.ico | Status: 404 | 처리 시간: 0.001s
+2026-01-16 15:34:17 | INFO     | app | 요청 시작 | GET /docs | Client: 127.0.0.1
+2026-01-16 15:34:17 | INFO     | app | 요청 완료 | GET /docs | Status: 200 | 처리 시간: 0.000s
+2026-01-16 15:34:18 | INFO     | app | 요청 시작 | GET /openapi.json | Client: 127.0.0.1
+2026-01-16 15:34:18 | INFO     | app | 요청 완료 | GET /openapi.json | Status: 200 | 처리 시간: 0.011s
+2026-01-16 15:38:54 | INFO     | app | 요청 시작 | GET /docs | Client: 127.0.0.1
+2026-01-16 15:38:54 | INFO     | app | 요청 완료 | GET /docs | Status: 200 | 처리 시간: 0.002s
+2026-01-16 15:38:54 | INFO     | app | 요청 시작 | GET /openapi.json | Client: 127.0.0.1
+2026-01-16 15:38:54 | INFO     | app | 요청 완료 | GET /openapi.json | Status: 200 | 처리 시간: 0.008s
+2026-01-16 15:39:22 | INFO     | app | 요청 시작 | POST /todos | Client: 127.0.0.1
+2026-01-16 15:39:22 | INFO     | app | 요청 완료 | POST /todos | Status: 404 | 처리 시간: 0.003s
+2026-01-16 15:39:30 | INFO     | app | 요청 시작 | POST /user/todos | Client: 127.0.0.1
+2026-01-16 15:39:30 | INFO     | app | 요청 완료 | POST /user/todos | Status: 200 | 처리 시간: 0.093s
+2026-01-16 15:39:41 | INFO     | app | 요청 시작 | GET /user/todos | Client: 127.0.0.1
+2026-01-16 15:39:41 | INFO     | app | 요청 완료 | GET /user/todos | Status: 200 | 처리 시간: 0.013s
